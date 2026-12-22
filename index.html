@@ -203,6 +203,31 @@
   .contact{background:var(--paper)}
   @media (max-width:1020px){.cards{grid-template-columns:repeat(2,1fr)}.steps-grid{grid-template-columns:repeat(2,1fr)}}
   @media (max-width:640px){.cards,.steps-grid{grid-template-columns:1fr}.steps,.faq{padding:64px 0 76px}.about-media::before{inset:-10px auto auto -10px}}
+
+  /* Correção de responsividade: sem rolagem horizontal no celular */
+  html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
+  img,svg,iframe,video{max-width:100%}
+  .wrap,.header-in,.hero-in{width:100%}
+  .intro-grid>*,.cards>*,.diff-grid>*,.steps-grid>*,.about-grid>*,.contact-grid>*,.footer-grid>*,.contact-item>*,.diff-item>*,.fact>*{min-width:0}
+  p,h1,h2,h3,li,a,strong,span{overflow-wrap:break-word}
+  .contact-item strong,.footer-links a{overflow-wrap:anywhere}
+  .card,.step,.contact-item,.map-box,.photo-slot{max-width:100%}
+  .brand{min-width:0}
+  .brand-text{min-width:0}
+  @media (max-width:640px){
+    .header-in{gap:12px;padding:12px 16px}
+    .brand{gap:10px}
+    .brand-mark{width:38px;height:38px;flex-basis:38px}
+    .brand-name{font-size:18px}
+    header .brand-sub{display:none}
+    nav.main{flex:0 0 auto}
+    nav.main a.btn-wa{padding:10px 16px}
+    .wrap,.hero-in{padding-left:20px;padding-right:20px}
+    .intro-grid,.cards,.diff-grid,.steps-grid,.about-grid,.contact-grid,.footer-grid{grid-template-columns:minmax(0,1fr)}
+    .btn-wa.big{max-width:100%;padding-left:24px;padding-right:24px;text-align:center}
+    .contact-item{padding:18px}
+    .map-link{max-width:calc(100% - 32px);text-align:center}
+  }
 </style>
 </head>
 <body>
